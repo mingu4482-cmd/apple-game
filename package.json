@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview"
   },
+"homepage": "https://mingu4482-cmd.github.io/apple-game/",
   "dependencies": {
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
